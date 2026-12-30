@@ -32,41 +32,41 @@ Visual Studio and Visual Studio Code are different products. This course focuses
 
 | Chapter | Topic |
 | --- | --- |
-| [01](chapters/01-introduction-and-editions.md) | Visual Studio overview and editions |
-| [02](chapters/02-installation-workloads-and-updates.md) | Installation, workloads, components, and updates |
-| [03](chapters/03-ide-tour-windows-and-layout.md) | IDE tour, windows, and layout |
-| [04](chapters/04-projects-solutions-and-templates.md) | Projects, solutions, and templates |
-| [05](chapters/05-code-editor-and-language-services.md) | Code editor and language services |
-| [06](chapters/06-navigation-search-and-productivity.md) | Navigation, search, and productivity |
-| [07](chapters/07-build-compile-and-dependencies.md) | Build, compile, and dependencies |
-| [08](chapters/08-run-configurations-and-profiles.md) | Run configurations and profiles |
-| [09](chapters/09-debugging-breakpoints-and-stepping.md) | Debugging, breakpoints, and stepping |
-| [10](chapters/10-variables-watches-and-call-stack.md) | Variables, watches, and call stack |
-| [11](chapters/11-exceptions-logging-and-diagnostics.md) | Exceptions, logging, and diagnostics |
-| [12](chapters/12-git-version-control-basics.md) | Git and version control |
-| [13](chapters/13-github-and-remote-collaboration.md) | GitHub and remote collaboration |
-| [14](chapters/14-unit-testing-and-test-explorer.md) | Unit testing and Test Explorer |
-| [15](chapters/15-test-coverage-and-quality-tools.md) | Test coverage and quality tools |
-| [16](chapters/16-nuget-packages-and-dependency-management.md) | NuGet and dependency management |
-| [17](chapters/17-csharp-development-workflow.md) | C# development workflow |
-| [18](chapters/18-cpp-development-workflow.md) | C++ development workflow |
-| [19](chapters/19-web-aspnet-development.md) | Web and ASP.NET development |
-| [20](chapters/20-desktop-development-winforms-wpf.md) | Windows Forms and WPF desktop development |
-| [21](chapters/21-cross-platform-mobile-and-game-development.md) | Cross-platform, mobile, and game development |
-| [22](chapters/22-databases-and-data-tools.md) | Databases and data tools |
-| [23](chapters/23-refactoring-code-analysis-and-formatting.md) | Refactoring, analysis, and formatting |
-| [24](chapters/24-performance-profiling-and-memory.md) | Performance profiling and memory |
-| [25](chapters/25-extensions-settings-and-customization.md) | Extensions, settings, and customization |
-| [26](chapters/26-terminal-command-prompt-and-cli.md) | Terminal, command prompt, and CLI |
-| [27](chapters/27-remote-debugging-containers-and-linux.md) | Remote debugging, containers, and Linux |
-| [28](chapters/28-ai-assisted-development.md) | AI-assisted development |
-| [29](chapters/29-security-secrets-and-signing.md) | Security, secrets, and signing |
-| [30](chapters/30-publishing-and-deployment.md) | Publishing and deployment |
-| [31](chapters/31-ci-cd-with-github-actions-and-azure-devops.md) | CI/CD with GitHub Actions and Azure DevOps |
-| [32](chapters/32-troubleshooting-repair-and-maintenance.md) | Troubleshooting, repair, and maintenance |
-| [33](chapters/33-capstone-task-tracker-app.md) | Capstone: task tracker application |
-| [98](chapters/98-visual-studio-shortcuts-and-reference.md) | Shortcuts and quick reference |
-| [99](chapters/99-exercises-challenges-and-answers.md) | Exercises, challenges, and answers |
+| [01](notes/01-introduction-and-editions.md) | Visual Studio overview and editions |
+| [02](notes/02-installation-workloads-and-updates.md) | Installation, workloads, components, and updates |
+| [03](notes/03-ide-tour-windows-and-layout.md) | IDE tour, windows, and layout |
+| [04](notes/04-projects-solutions-and-templates.md) | Projects, solutions, and templates |
+| [05](notes/05-code-editor-and-language-services.md) | Code editor and language services |
+| [06](notes/06-navigation-search-and-productivity.md) | Navigation, search, and productivity |
+| [07](notes/07-build-compile-and-dependencies.md) | Build, compile, and dependencies |
+| [08](notes/08-run-configurations-and-profiles.md) | Run configurations and profiles |
+| [09](notes/09-debugging-breakpoints-and-stepping.md) | Debugging, breakpoints, and stepping |
+| [10](notes/10-variables-watches-and-call-stack.md) | Variables, watches, and call stack |
+| [11](notes/11-exceptions-logging-and-diagnostics.md) | Exceptions, logging, and diagnostics |
+| [12](notes/12-git-version-control-basics.md) | Git and version control |
+| [13](notes/13-github-and-remote-collaboration.md) | GitHub and remote collaboration |
+| [14](notes/14-unit-testing-and-test-explorer.md) | Unit testing and Test Explorer |
+| [15](notes/15-test-coverage-and-quality-tools.md) | Test coverage and quality tools |
+| [16](notes/16-nuget-packages-and-dependency-management.md) | NuGet and dependency management |
+| [17](notes/17-csharp-development-workflow.md) | C# development workflow |
+| [18](notes/18-cpp-development-workflow.md) | C++ development workflow |
+| [19](notes/19-web-aspnet-development.md) | Web and ASP.NET development |
+| [20](notes/20-desktop-development-winforms-wpf.md) | Windows Forms and WPF desktop development |
+| [21](notes/21-cross-platform-mobile-and-game-development.md) | Cross-platform, mobile, and game development |
+| [22](notes/22-databases-and-data-tools.md) | Databases and data tools |
+| [23](notes/23-refactoring-code-analysis-and-formatting.md) | Refactoring, analysis, and formatting |
+| [24](notes/24-performance-profiling-and-memory.md) | Performance profiling and memory |
+| [25](notes/25-extensions-settings-and-customization.md) | Extensions, settings, and customization |
+| [26](notes/26-terminal-command-prompt-and-cli.md) | Terminal, command prompt, and CLI |
+| [27](notes/27-remote-debugging-containers-and-linux.md) | Remote debugging, containers, and Linux |
+| [28](notes/28-ai-assisted-development.md) | AI-assisted development |
+| [29](notes/29-security-secrets-and-signing.md) | Security, secrets, and signing |
+| [30](notes/30-publishing-and-deployment.md) | Publishing and deployment |
+| [31](notes/31-ci-cd-with-github-actions-and-azure-devops.md) | CI/CD with GitHub Actions and Azure DevOps |
+| [32](notes/32-troubleshooting-repair-and-maintenance.md) | Troubleshooting, repair, and maintenance |
+| [33](notes/33-capstone-task-tracker-app.md) | Capstone: task tracker application |
+| [98](notes/98-visual-studio-shortcuts-and-reference.md) | Shortcuts and quick reference |
+| [99](notes/99-exercises-challenges-and-answers.md) | Exercises, challenges, and answers |
 
 ## Getting started
 
